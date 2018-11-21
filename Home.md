@@ -7,3 +7,5 @@ This repo was created:
 * To show pull requests
 * To show issues
 * To show wiki's
+
+[My GitHub](https://github.com/LiuJianwen219/learning/wiki/Home/_edit)
